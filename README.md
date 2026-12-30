@@ -4,20 +4,24 @@ Claude'a "kontrol et" deyince kendi yaptığı işe kendisi bakıyor ve çoğu z
 
 ## Kurulum
 
-### Claude uygulaması ve claude.ai
+Claude'a şunu yapıştır:
 
-1. [kor-hakem.zip](https://github.com/GrafikBurak/kor-hakem/releases/latest/download/kor-hakem.zip) dosyasını indir. Açma, zip olarak kalsın.
-2. Sol menüden Plugins'e gir, Add de, Upload plugin'i seç, zip'i yükle. Menünde Customize yazıyorsa: Customize, Skills, artı işareti, Upload a skill.
+```
+https://github.com/GrafikBurak/kor-hakem bunu kur
+```
 
-### Claude Code
+Claude uygulamasında ve claude.ai'da önüne bir kart gelir, Kaydet'e bas. Claude Code'da kendisi kurar. Sonra yeni bir sohbet aç.
 
-Terminal'e yapıştır:
+Gizli sohbette kuramaz, normal sohbette yap.
+
+<details>
+<summary>Terminalden kurmak istersen</summary>
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/GrafikBurak/kor-hakem/main/kur.sh | bash
 ```
 
-Sonra yeni bir sohbet aç.
+</details>
 
 ## Kullanım
 
